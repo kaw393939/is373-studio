@@ -86,7 +86,7 @@
       {
         "key": "group-improve",
         "title": "3. Group content system final readiness",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "time": "11:59 p.m.",
         "status": "posted",
         "assignmentId": 769195,
@@ -312,9 +312,9 @@
       },
       {
         "date": "2026-12-08",
-        "label": "Tue Dec 8 \u00b7 Protected repair and peer review",
+        "label": "Tue Dec 8 \u00b7 Regular-class Demo Day",
         "bring": "Portfolio, RAG and group demo links, open issues and realistic peer tasks.",
-        "work": "Repair and improve existing work; update case studies from actual evidence.",
+        "work": "Present if scheduled; use remaining time to repair, get feedback and retest.",
         "review": "Real peers try the deliverables; group partners cross-review comparable work.",
         "update": "Link observation, issue, meaningful change and retest.",
         "due": [],
@@ -330,16 +330,16 @@
           "link": "/examples/group",
           "text": "Group improvement example"
         },
-        "note": "Protected finishing/rehearsal time. No new stack, tool or planned feature.",
+        "note": "Slides are optional. Check Canvas for presentation details.",
         "win": "Improve the same scope and make your contribution clear."
       },
       {
         "date": "2026-12-10",
-        "label": "Thu Dec 10 \u00b7 Protected finish and rehearsal",
+        "label": "Thu Dec 10 \u00b7 Regular-class Demo Day",
         "bring": "Final links, checks, case studies and a short demonstration.",
-        "work": "Finish repairs, retest and rehearse all three deliverables.",
+        "work": "Present if scheduled; use remaining time to repair, get feedback and retest.",
         "review": "Verify links and ask each person to explain a decision and contribution.",
-        "update": "Submit Improve links by 11:59 p.m.; keep them current for Dec 18.",
+        "update": "Submit both final project page URLs by 2:20 p.m. Eastern. Keep those URLs unchanged; complete the separate Improve reviews by their Canvas deadlines.",
         "due": [],
         "next": [
           "individual-improve",
@@ -353,27 +353,27 @@
           "link": "/examples/student-walkthrough",
           "text": "Walkthrough and limits"
         },
-        "note": "Protected finishing/rehearsal time. No new stack, tool or planned feature.",
+        "note": "Slides are optional. Check Canvas for presentation details.",
         "win": "Finish a truthful, reproducible demonstration."
       },
       {
         "date": "2026-12-18",
-        "label": "Fri Dec 18 \u00b7 Demo Day / final period",
+        "label": "Fri Dec 18 \u00b7 Zoom redo only",
         "bring": "Hosted portfolio/RAG and group system, chosen revision and contribution evidence.",
-        "work": "Demonstrate the career-informed portfolio, RAG and group problem/workflow.",
+        "work": "Zoom redo only for students who receive a zero.",
         "review": "Each person explains their own decisions, checks, improvement and limits.",
         "update": "Keep historical evidence and record instructor-requested follow-up.",
         "due": [],
         "next": [],
         "guide": {
           "link": "/demo-days",
-          "text": "Demo preparation"
+          "text": "Demo and redo details"
         },
         "example": {
           "link": "/course/sources",
-          "text": "Confirmed facts and delivery status"
+          "text": "Course sources"
         },
-        "note": "8:30-11 a.m. Eastern. Follow Canvas for confirmed delivery/joining details.",
+        "note": "Check the Canvas announcement for eligibility and joining details.",
         "win": "Show useful work and explain how you know it works."
       }
     ]
