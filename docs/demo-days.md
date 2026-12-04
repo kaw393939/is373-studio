@@ -1,23 +1,18 @@
 # Demo Day: explain and demonstrate
 
-**Friday, December 18, 2026, 8:30-11 a.m. Eastern.** **Delivery mode, joining details and presentation order must be confirmed in Canvas.** The published syllabus lists CKB 114, but do not assume the final is exclusively in person or that a prior Zoom link is authoritative. Confirm the current instructor announcement before attending.
+Present **Dec 8 or Dec 10** during regular class, **1–2:20 p.m. Eastern in GITC 3600**. There is no separate in-class final or test. The Dec 18 Zoom redo is only for students who receive a zero. See the [current Canvas announcement](https://njit.instructure.com/courses/70733/discussion_topics/521712?is_announcement=true) for logistics.
 
-## Finish before presenting
+## Submit your final project pages
 
-Dec 8/10 are protected finishing, feedback, retesting and rehearsal classes. Submit Improve/final readiness by Dec 10 at 11:59 p.m. Keep those record/site URLs current for Demo Day. Finals reuse the Improve evidence and your explanation rather than requiring another report.
+Submit two direct portfolio page URLs in Canvas by **Dec 10 at 2:20 p.m. Eastern**: one page linking both individual articles for the [individual final: portfolio + RAG](https://njit.instructure.com/courses/70733/assignments/769196), and your own portfolio page for the [group content system final](https://njit.instructure.com/courses/70733/assignments/769197). On the group page, show what you personally contributed. Link the live work, code, and review issues or resulting changes. Submit project pages, not your homepage or a slide deck.
 
-## Prepare the required PowerPoint
+The separate [Individual Improve](https://njit.instructure.com/courses/70733/assignments/769194) is due **Dec 10 at 11:59 p.m. Eastern**, and [Group Improve](https://njit.instructure.com/courses/70733/assignments/769195) is due **Dec 11 at 11:59 p.m. Eastern**. Keep the submitted final URLs the same; you can update their contents through the applicable Improve deadline.
 
-The Canvas final assignments require a short PowerPoint to support the live demonstration. Each student prepares their own presentation for the individual portfolio and RAG app; each team prepares one shared presentation for its group content system.
+A post about hosting the server yourself is an optional résumé or portfolio addition, not part of the final or its grade. Leave out credentials and sensitive configuration.
 
-Use a consulting-style story:
+## Prepare your demo {#prepare-the-required-powerpoint}
 
-1. Problem and audience.
-2. Solution and live demo.
-3. Evidence and results, showing your own contribution.
-4. Lessons and next steps.
-
-Give each slide one clear takeaway and use screenshots or simple visuals. Keep the slides brief so the demonstration and questions fit your assigned slot. Canvas will confirm presentation slots, duration and delivery details. The final assessments reuse the Dec 10 links; no duplicate final report or new upload is due Dec 18.
+Slides are optional. Use simple visuals and keep text short. Show the problem and audience, a working task, the evidence behind a decision, and what you learned. Leave time for questions.
 
 ## Organize your demo around all three deliverables
 

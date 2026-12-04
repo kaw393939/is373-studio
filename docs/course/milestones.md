@@ -26,7 +26,7 @@ Each stage has one combined individual review and one group review, 100 points e
 | Plan - Nov 17, 1 p.m. | Three original job postings, compare two directions, target role/reader, evidence map, page outline and two lightweight layout options | Compare vector/graph/RAG; choose architecture; permitted sources, import/representation sketch, evaluation questions and hosting plan | Reader/course problem, permitted sources, two approaches, chosen workflow, stories/checks and owner/reviewer split |
 | Build - Nov 24, 1 p.m. | Hosted portfolio foundation with introduction, target direction, navigation and project placeholders accurately labeled | Small working hosted import → retrieval → chat journey; sources, actual checks and limits | One integrated useful source-to-output workflow; current contributions and checks |
 | Checked Release - Dec 3, 1 p.m. | Readable hosted portfolio, accurate project case studies and working evidence/contact links | Working hosted app, persistent data, source references, actual query evaluation, version and repeatable setup | Hosted shared workflow, provenance, integration checks, version/setup and contribution links |
-| Improve - Dec 10, 11:59 p.m. | A peer finds your direction and evidence; improve/retest the portfolio and finish case studies | A peer tries supported and missing-evidence questions; improve/retest the app and preserve final evidence | A peer tries the shared workflow; meaningful fix/retest, final team record and individual contribution evidence |
+| Improve (individual Dec 10; group Dec 11, both 11:59 p.m.) | A peer finds your direction and evidence; improve/retest the portfolio and finish case studies | A peer tries supported and missing-evidence questions; improve/retest the app and preserve final evidence | A peer tries the shared workflow; meaningful fix/retest, final team record and individual contribution evidence |
 
 ## Project review and final rubric
 
@@ -48,11 +48,13 @@ Use the matching published Canvas review box. The current gradebook has **two su
 
 At Plan, a hosted link is optional: label local setup, planned URLs and unbuilt work clearly. A working hosted foundation and small app journey are required at Build. Add short changed/checked/next notes under each deliverable; reuse existing evidence rather than writing duplicate reports.
 
-The final gradebook assessment date is **Dec 18, 8:30 a.m. Eastern**, when Demo Day begins. Finals use Canvas No Submission assessments; no additional upload or report is due that morning.
+### Final project hand-ins
 
-Final assessment reuses your Improve links and Demo Day explanation; no second final report. Keep links current and notify the instructor in Canvas if they change. Individual final assesses portfolio plus RAG together; group final assesses the shared content system and each person's contribution.
+Submit two direct portfolio page URLs in Canvas by **Dec 10 at 2:20 p.m. Eastern**: one page linking both individual articles for the [individual final: portfolio + RAG](https://njit.instructure.com/courses/70733/assignments/769196), and your own portfolio page for the [group content system final](https://njit.instructure.com/courses/70733/assignments/769197). On the group page, show what you personally contributed. Link the live work, code, and review issues or resulting changes. Submit project pages, not your homepage or a slide deck.
 
-The final assignments also require a short PowerPoint: each student prepares their own for the individual work, and each team prepares one shared deck for its group system. See the [Demo Day guide](/demo-days#prepare-the-required-powerpoint) for the story structure. Slots, duration and delivery details follow in Canvas.
+The separate [Individual Improve](https://njit.instructure.com/courses/70733/assignments/769194) is due **Dec 10 at 11:59 p.m. Eastern**, and [Group Improve](https://njit.instructure.com/courses/70733/assignments/769195) is due **Dec 11 at 11:59 p.m. Eastern**. Keep the submitted final URLs the same; you can update their contents through the applicable Improve deadline.
+
+[Demo Day guide](/demo-days) covers regular-class presentations, optional slides, and Zoom redo eligibility.
 
 ## Canvas grade weights
 

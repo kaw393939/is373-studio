@@ -36,7 +36,7 @@ Introduce Nov 24, workshop Dec 1, submit **Dec 3 at 1 p.m.** Demonstrate actual 
 
 **Dec 8 and 10 are protected work/review/rehearsal classes.** No new tool, stack or planned feature. Each deliverable gets real peer feedback, a meaningful improvement and a retest. Update the portfolio case studies from actual project evidence.
 
-Submit Improve/final readiness **Dec 10 at 11:59 p.m.** Keep those URLs current for **Demo Day, Dec 18, 8:30-11 a.m. Eastern**. Follow Canvas for delivery/joining details and slots.
+Present in regular class on **Dec 8 or Dec 10**. Submit both final project URLs by **Dec 10 at 2:20 p.m. Eastern**. Follow Canvas for details; the Dec 18 Zoom redo is only for students who receive a zero.
 
 ## Keep the handoff small
 

@@ -52,7 +52,7 @@ For a manageable start, use about **five permitted short documents** and **five 
 
 Your portfolio **shows** your individual RAG and your contribution to your team's content system. Every milestone advances the **same three deliverables**: Research → Plan → Build → Checked Release → Improve → Demo Day. [See the complete three-deliverable map](/course/overview).
 
-For the December 18 final demonstration, keep your URLs and actual evidence ready; [presentation guidance](/demo-days) explains the short slides. **Join/location details must be confirmed in Canvas**; do not assume a Zoom link or a classroom location from earlier examples.
+Present Dec 8 or Dec 10 in regular class and submit your final project page URLs by Dec 10 at 2:20 p.m. Eastern. [Demo and submission guidance](/demo-days) covers optional slides and the Dec 18 Zoom redo for students who receive a zero.
 
 Older [Server and App Studio assignments](/projects/studios) remain separate work. Their November 6 deadline is in the past; they are **not** a new requirement for the RAG Plan. Follow Canvas and instructor guidance on any individual resubmission arrangements.
 

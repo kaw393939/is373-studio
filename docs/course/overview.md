@@ -58,6 +58,6 @@ Develop all three through Plan, Build, Checked Release and Improve. Keep three c
 
 Canvas currently collects sections 1 and 2 in one individual review box and section 3 in a group review box at each stage. **Two submission boxes do not mean two deliverables.** Use the headings so both individual deliverables can be reviewed separately within the same submission. No duplicate weekly reports.
 
-Research Nov 10/12; Plan Nov 17; Build Nov 24; Checked Release Dec 3; Improve/final readiness Dec 10. Dec 8/10 are protected for fixes and rehearsal. Demo Day: Dec 18, 8:30-11 a.m. Eastern.
+Research Nov 10/12; Plan Nov 17; Build Nov 24; Checked Release Dec 3; Regular-class demos Dec 8/10; both final project URLs due Dec 10 at 2:20 p.m. Eastern. Individual Improve is due Dec 10 and group Improve Dec 11, both at 11:59 p.m. Eastern. Dec 18 Zoom is only for students who receive a zero.
 
 [Three-deliverable milestone checklist](/course/milestones) · [Copy the record](/templates/project-record) · [Student handouts](/handouts/) · [Demo preparation](/demo-days). Canvas carries official deadlines, submissions and grades.
